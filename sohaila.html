@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css"/>
+    <title>    التجاره الالكترونية :آليات عرض المنتجات وإستقبال  </title>
+    <script src="sohaila.js" defer></script>
+</head>
+<body>
+        <header class="site-header page active" id="home">
+            <h1>التجاره الالكترونية </h1> 
+            <p id="welcomemessage">كيف تعرض المتاجر الالكترونيةالمنتجات متستقبل الطلبات </p>
+            <button type="button"class="next-btn" data-next="display">دخول المتجر</button>
+        </header>
+        <div class="deal-banner">
+        <svg class="store-icon" viewbox="0 0 24 24" width="24" height="24"aria-hidden="true">
+            <path d="M3 6h18l-2 10H5L3 6zm4 13a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm10 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3z"/>
+        </svg>
+        <span class="deal-badge">عرض اليوم</span>
+        <span>خصم حتي 30% علي الساعات و السماعات لفترة محدودة</span>
+        <button type="button"id="prevcustombtn">السابق</button>
+        <span id="customercounter">1/2</span>
+        <button type="button"id="nextcustombt">التالي</button>
+
+    </div>
+        <nav class="navbar">
+            <a href="#display>عرض المنتجات</a>
+            <a href="#orders">استقبال الطلبات</a>
+            <a href="#comparison">مقارنة طريقه الدفع</a>
+            <input type="text" id="searchinput" placeholder="ابحث عن منتج..." />
+            <span class="cart-badge">السلة:<strong id="cartcount">0</strong></span>
+        </nav>
+        <main>
+            <section id="display" class="card page">
+                <h2>عرض المنتجات</h2>
+                <div class="slider-wrapper"> 
+                    <!--شريحة 1:السماعة-->
+                    <div class="product-card product-slide active-slide">
+                        </div>
+                    </div>
+                </div>
+                <p>يعتمد المتجر الالكتروني علي عرض واضح يسهل علي العميل اتخاذ قرار الشراء</p>
+                <ul>
+                    <li><strong>صور و وصف واضح:</strong>صور عاليه الجوده ,السعر ,المواصفات ,توفر المنتج.</li>
+                    <li><strong>تصنيفات وبحث وفلترة:</strong>تقسيم المنتجات جسب الفئة او السعر.</li>
+                    <li><strong>زر إضافه للسلة:</strong>يتيح للعميل تجميع أكتر من منتج بسهولة.</li>
+                </ul>
+                <div class="products-grid">
+                        <!--شريحة 1:السماعة-->
+                    <div class="product-card product-slide active-slide">
+                        </div>
+                    </div>
+                    <article class="product-card" data-name="سماعة لاسلكية"></article>
+                        <div class="product-img">
+                            <div>
+                                <img src="img/download.webp" alt="سماعة لاسلكية">
+                            </div>
+                        </div>
+                        <h3>سماعة لاسلكية</h3>
+                        <div class="rating">(4.8)</div>
+                        <p class="price"><strong>850</strong>ج.م</p>
+                        <button type="button" class="select-product-btn" data-product="سماعة لاسلكية-ج. <strong> 850 </strong>"></button>
+                    </article>
+                    </div>
+                </div>
+                <div class ="products-grid">
+                        <!--شريحة 2:الساعة-->
+                    <div class="product-card product-slide active-slide">
+                        </div>
+                    </div>
+                <article class="product-card" data-name="ساعة ذكية">
+                    <div class="product-img">
+                        <img src="img/images (2).jfif" alt="ساعة ذكية"/>
+                    </div>
+                        <h3>ساعة ذكية</h3>
+                        <div class="rating">(4.5)</div>
+                        <p class="price"><strong>1400</strong>ج.م</p>
+                        <button type="button" class="select-product-btn" data-product="ساعة ذكية -ج.م<strong>1400</strong">
+                        </button>
+                </article>
+            </section>
+            <div class="product-card">
+                    <!--شريحة 3:الكيبورد-->
+                    <div class="product-card product-slide active-slide">
+                        </div>
+                    </div>
+                <div class="product-img">
+                    <img src="img/download (1).webp" alt="كيبورد لاسلكي">
+                </div>
+                <h3>كيبورد لاسلكي</h3>
+                <div class="rating">(4.7)</div>
+                <p class="price"><strong>650</strong>ج.م</p>
+                <button class="select-product-btn" type="button"للسله اضافه></button>
+            </div>
+            <div class="product-card">
+                    <!--شريحة 4:الماوس -->
+                    <div class="product-card product-slide active-slide">
+                        </div>
+                    </div>
+                <div class="product-img">
+                    <img src="img/download (2).webp" alt="ماوس جيمنج">
+                </div>
+                <h3>ماوس جيمنج</h3>
+                <div class="rating">(4.7)</div>
+                <p class="price"><strong>420</strong>ج.م</p>
+                <button class="select-product-btn" type="button"للسله اضافه></button>
+            </div>
+            <div class="product-card">
+                    <!--شريحة 5:باور بانك-->
+                    <div class="product-card product-slide active-slide">
+                        </div>
+                    </div>
+                <div class="product-img">
+                    <img src="img/shopping.webp" alt="باور بانك 20000mAh">
+                </div>
+                <h3>باور بانك</h3>
+                <div class="rating">(4.9)</div>
+                <p class="price"><strong>1100</strong>ج.م</p>
+                <button class="select-product-btn" type="button"للسله اضافه></button>
+            </div>
+                <div class="product-card">
+                        <!--شريحة 6:فلاش ميموري-->
+                    <div class="product-card product-slide active-slide">
+                        </div>
+                    </div>
+                <div class="product-img">
+                    <img src="img/shopping (1).webp" alt="فلاش ميموري">
+                </div>
+                <h3>فلاش ميموري</h3>
+                <div class="rating">(4.9)</div>
+                <p class="price"><strong>280</strong>ج.م</p>
+                <button class="select-product-btn" type="button"للسله اضافه></button>
+                <button type="button" class="next-btn" data-next="orders">التالي: الطلبات</button>
+                <div class="slide-controls">
+                    <button type="button" id="prevslidebtn" class="slide-btn">المنتج الالسابق</button>
+                    <span id="slidecounter">1/6</span>
+                    <button type="button"id="nextslidebtn" class="slide-btn">المنتج التالي</button>
+                </div>
+                <--زر الانتقال لصفحة الطلبات--!>
+                <button type="button" class="next-btn" data-next="orders">التالي :الطلبات</button>
+            </section>
+            </div>
+            <section id="comparison" class="card page">
+                <h2>2. كيف يستقبل المتجر الطلبات</h2>
+                <p>بعد إختيار المنتج , يمر الطلب بخطوات منظة حتي يصل للعميل ولوحة إدارة المتجر:</p>
+                <ol>
+                    <li>العميل يختار المنتج ويدخل بياناتة (الاسم, الهاتف, العنوان).</li>
+                    <li>يتم تسجيل الطلب في قاعدة بيانات أو اشغار لصاحب المتجر .</li>
+                    <li>تأكيد الطلب وتجهيز الشحن وتحديث حالة الطلب</li>
+                    <button type="button"id="prevcustombtn">السابق</button>
+        <span id="customercounter">1/2</span>
+        <button type="button"id="nextcustombt">التالي</button>
+                </ol>
+                <form id="orderfrom" class="order-from">
+                    <label for="selectedproduct">المنتج المختار:</label>
+                    <input type="text" id="selectedproduct" name="selectedproduct" placeholder="إختر منتجا من الأعلي أو اكتب اسمة" required/>
+
+                    <label for="customername">إسم العميل: </label>
+                    <input type="text" id="customername" name="customername" placeholder="مثال: سهيله محمد" required/>
+
+                    <label for="customerphone">رقم الهاتف:</label>
+                    <input type="tel" id="customerphone" name="customerphone" placeholder="01564368956" required />
+
+                    <button type="submit">إرسال الطلب</button>
+                    <button type="button"id="prevcustombtn">السابق</button>
+        <span id="customercounter">1/2</span>
+        <button type="button"id="nextcustombt">التالي</button>
+                </form>
+
+                <p id="orderstatus" class="status-msg"></p>
+                    <button type="button" class="next-btn" data-next="comparison">التالي :المقارنة والجدول</button>
+            </section>
+            
+            <section id="comparison" class="card">
+                <h2>3. مقارنة سريعة لطرق استقبال ودفع الطلبات</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>الطريقة</th>
+                            <th>المميزات</th>
+                            <th>مناسبة لمن</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>الدفع عند الاستلام(cod)</td>
+                            <td>ثقة أعلي للعملاء قبل الدفع</td>
+                            <td> المتاجر الناشئه في البداية</td>
+                        </tr>
+                        <tr>
+                            <td>الدفع الإلكتروني(بطاقات / محافظ) </td>
+                            <td>تأكيد فوري وتقليل الطلبات الوهمية</td>
+                            <td>المتاجر المتوسطة والكبيرة</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <button type="button"id="prevcustombtn">السابق</button>
+        <span id="customercounter">1/2</span>
+        <button type="button"id="nextcustombt">التالي</button>
+            </section>
+        </main>
+
+        <footer>
+            <p>مشروع تعريفي عن التجارة الإلكترونية -HTML &amp; CSS &amp; js </p>
+        </footer>
+</body>
+</html>
